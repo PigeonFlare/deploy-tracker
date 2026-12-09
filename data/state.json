@@ -58,14 +58,15 @@
   "2026-10-21",
   "2026-10-28",
   "2026-11-04",
-  "2026-11-11"
+  "2026-11-11",
+  "2026-11-18"
  ],
  "reddit_cursors": {
-  "SideProject": 1796472560,
-  "InternetIsBeautiful": 1796582861,
-  "IMadeThis": 1796582861,
-  "ClaudeAI": 1796580758,
-  "SaaS": 1796582861
+  "SideProject": 1796483195,
+  "InternetIsBeautiful": 1796667025,
+  "IMadeThis": 1796625182,
+  "ClaudeAI": 1796606788,
+  "SaaS": 1796650404
  },
  "archive_limit": 100
 }
